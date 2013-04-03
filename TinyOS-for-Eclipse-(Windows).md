@@ -33,17 +33,10 @@ It is assumed that you have followed the steps and installed TinyOS in your comp
 14.When you press you notice that eclipse will start to check some variables below, be sure that there is no error there. If you see some errors, recheck the previous steps.
 ![tinyos3](https://raw.github.com/erdemire/Figures/master/tinyos3.JPG)
 15. Time to build the first program. Go to new, then press example 
-
-
-16. Select TinyOS Example. Enter a name for your project and choose these options to build the Blink example. When you press finish,  wait for a while for eclipse parse and put all the files in order.
- 
-
-
-
-
-
-
-
-
-
-10.	When it is done you will see this project and the exe file like that:
+![tinyos5](https://raw.github.com/erdemire/Figures/master/tinyos5.JPG)
+16. Select TinyOS Example.
+![tinyos6](https://raw.github.com/erdemire/Figures/master/tinyos6.JPG)
+17. Enter a name for your project and choose these options to build the Blink example. When you press finish,  wait for a while for eclipse parse and put all the files in order.
+![tiny0s7](https://raw.github.com/erdemire/Figures/master/tinyos7.JPG)
+18.	When it is done you will see this project and the exe file like that:
+![tinyos8](https://raw.github.com/erdemire/Figures/master/tinyos8.JPG)
