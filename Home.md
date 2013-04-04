@@ -4,4 +4,4 @@ This is a fork of the [original TinyOS](https://github.com/tinyos/tinyos-main) s
 
 - [Installation on Ubuntu](wiki/Install-on-Ubuntu)
 - [Installation on Windows](wiki/Install-on-Windows)
-- [TinyOS for Eclipse (Windows)](wiki/TinyOS-for-Eclipse-(Windows))
+- [TinyOS for Eclipse (Windows)](wiki/TinyOS-for-Eclipse-Windows)
