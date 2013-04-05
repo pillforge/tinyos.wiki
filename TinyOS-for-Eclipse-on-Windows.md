@@ -7,6 +7,7 @@ It is assumed that you have followed the steps and installed TinyOS in your comp
 
 2. Go to Cygwin’s website(  http://www.cygwin.com/ ), download and run setup.exe Select Install from Internet, use C:\cygwin for root directory, direct connection options. Choose the closest server to download the packages. For our case, it is ftp.gtlib.gatech.edu. It will ask you the packages you want to download and you will see that some packages have already been downloaded. Select and install these additional packages to cygwin.
 ![cygwin setup](https://raw.github.com/erdemire/Figures/master/cygwinsetup.jpg)
+![packages cygwin](https://raw.github.com/erdemire/Figures/master/packagestoinstall.jpg)
 3. Go eclipse website (http://eclipse.org/downloads/ ) and download 32 bit eclipse. After you download eclipse, you do not need to run a setup file to install it. Only open the zip file and extract the eclipse file to you C: drive. This means that your eclipse will be at C:\eclipse location.  
 ![eclipse setup](https://raw.github.com/erdemire/Figures/master/eclipsesetup.jpg)
 4. You need to install some packages to compile gygwin, mingw and visual c++ files usign this ide. So open eclipse, go to help and press Install new software…. 
