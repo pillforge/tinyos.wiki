@@ -20,3 +20,12 @@
    - Yet2 - Refactoring
    - Yet2 - TinyOS Debugger
    - Yet2 - TinyOS Search
+
+6. Restart Eclipse and select the "TinyOS" perspective (Window menu).
+
+7. Select "Window/Preferences" and setup the environment at the "TinyOS/Environments/TinyOS 2.x unix-environemnt" node. If you followed [this tutorial](wiki/Install-on-Ubuntu) the defaults should be OK, and no architecture specific paths should be set, otherwise set the directory paths properly.
+
+8. Run "TinyOS/Check installation..." for verifying your setup
+
+
+       
