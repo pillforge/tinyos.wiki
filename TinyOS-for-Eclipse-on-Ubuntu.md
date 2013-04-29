@@ -29,16 +29,16 @@
 
 9. Start a new example project: "File/New/Example..." and select "TinyOS Example"
 
-     Name: MyBlink
-     Environment: TinyOS Unix Wrapper 2
-     Example: Blink
-     Target: telosb
+        Name: MyBlink
+        Environment: TinyOS Unix Wrapper 2
+        Example: Blink
+        Target: telosb
 
 10. Select "Run/Run Configurations..." and select "TinyOS Build":
 
-    Name: MyBlinkConfig
-    Project: MyBlink
-    Extras: **select debug**
+        Name: MyBlinkConfig
+        Project: MyBlink
+        Extras: **select debug**
 
     Click "Apply"
 
@@ -46,11 +46,11 @@
 
 12. Select "Run/External Tools/External Tools Configurations..." and select "Program"
 
-    Name: mspdebug
-    Location: /usr/bin/mspdebug (or your custom location)
-    Working Directory: select "Workspace..." and select "MyBlink/build/telosb"
-    Arguments: rf2500 
-               "prog main.exe"
+        Name: mspdebug
+        Location: /usr/bin/mspdebug (or your custom location)
+        Working Directory: select "Workspace..." and select "MyBlink/build/telosb"
+        Arguments: rf2500 
+                   "prog main.exe"
     
 
  
