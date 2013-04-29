@@ -52,7 +52,30 @@
         Arguments: rf2500 
                    "prog main.exe"
     
+    Click "Apply"
 
- 
+13. Click "Run/External Tools/mspdebug" for programming the mote
+
+14. Select "Run/Debug Configurations..." and select "TinyOS Debugger"
+
+        Name: MyBlinkDebug
+        Project: MyBlink
+        TinyOS Binary: build/telosb/main.exe
+        GDB Proxy: User defined command
+        GDB Proxy Command: mspdebug 2500 gdb
+        GDB Debugger: msp430-gdb
+        Select "Verbose console mode"
+        Port: 2000
+
+    Click "Apply"
+
+15. Select "Project/Properties" and select "TinyOS Source". Click on "Link Source..."
+
+        Linked folder location: /opt/tinyos
+        Folder name: tinyos
+
+16. Source code level debugging should work now by using "Run/Debug".
+
+
 
        
