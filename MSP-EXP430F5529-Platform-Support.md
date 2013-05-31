@@ -26,6 +26,7 @@ UART
     exported by the chip specific modules to the platform specific module PlatformSerialP.
 -   The function printf can be used for writing debug messages via UART. You can use one of the SerialPrintfC or PrintfC 
     components. Note, however, that the PrintfC component also needs the SerialStartC component to be named in your app.
+
 Flashing
 ========
 
