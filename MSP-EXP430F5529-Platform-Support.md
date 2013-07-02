@@ -30,6 +30,19 @@ The make target for the experimenter board is exp430, thus the make command is:
     components. Note, however, that the PrintfC component also needs the SerialStartC component to be named in your app.
 
 ## Flashing
+The proper Udev rules need to be set in Linux in order to have permission to use the USB programmers. Place the 
+following in /etc/udev/rules.d/82-msp430.rules and chmod it to 644.
+
+```
+#mspdebug
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="0451", ATTRS{idProduct}=="f432", MODE="0666", GROUP="users"
+
+#msp430-bsl
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="2047", ATTRS{idProduct}=="0200", MODE="0666", GROUP="users"
+
+#msp fet430uif
+SUBSYSTEMS=="usb", ATTRS{idVendor}=="0451", ATTRS{idProduct}=="f430", MODE="0666", GROUP="users"
+```
 
 ### mspdebug
 
@@ -50,6 +63,13 @@ According to [this](http://gitorious.org/openchronos/pages/Flashing) running the
 bit faster.
 
     $ echo "opt fet_block_size 1024" > ~/.mspdebug
+
+Once in a while, programming fails for an unkown reason and power cycling the board doesn't seem to help. The only way 
+to "bring it back to life" is to start mspdebug and running prog on the exe file instead of the hex output:
+    
+    $ mspdebug rf2500
+    $ prog build/exp430/main.exe
+
 
 ### bsl5
 
@@ -74,5 +94,24 @@ EXP430 board, the BSL button has to be pressed during reset or power up.
 
 ## ADC
 
-Only platform specific modifications (pin definitions) were necessary to get the ADC to work.
+Only platform specific modifications (pin definitions) were necessary to get the ADC to work. The ADC Streaming 
+functionality had a bug where it was always returning 0 as the number of bytes read when signalling bufferDone.
 
+## Timers
+There are two timer modules in the 5529: Timer_A and Timer_B. There are 3 timers in Timer_A and 1 in Timer_B. The 3 
+timers in Timer_A have 5, 3, and 3 capture/compare components respectively. The timer in Timer_B has 7 caputre/compare 
+modules. Timer_A and Timer_B are identical with a few exceptions which make Timer_B more featureful(Refer to datasheet).
+
+In the 5529 datasheet and TinyOS header files, Timers are designated with the module they belong to and the number of 
+capture/compare components they have. Thus, Timer 0 from Timer_A is designated as Timer0_A5 while Timer 0 in Timer_B is 
+designated as Timer0_B7. TinyOS uses all the timers in Timer_A for various purposes. The following is a list of all the 
+timers available and their current/conventional use in TinyOS.
+
+- Timer0_A5: Timer for TMilli
+- Timer1_A3: Timer for TMicro
+- Timer2_A3: Timer for Radio
+- Timer0_B7: Unused
+
+### PWM
+
+There is jitter of 100us when a ~120Hz PWM signal is generated from SMCLK.
