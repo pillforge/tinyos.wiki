@@ -62,7 +62,7 @@
         Project: MyBlink
         TinyOS Binary: build/telosb/main.exe
         GDB Proxy: User defined command
-        GDB Proxy Command: mspdebug 2500 gdb
+        GDB Proxy Command: mspdebug rf2500 gdb
         GDB Debugger: msp430-gdb
         Select "Verbose console mode"
         Port: 2000
