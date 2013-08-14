@@ -12,3 +12,6 @@ Tutorials and documentation about porting TinyOS to a new platform:
 - [How to Create a New Platform in TinyOS](https://www.youtube.com/watch?v=8_ffRDmIG8k)
 - [TinyOS with Eclipse video tutorial](https://www.youtube.com/watch?v=IO5spZwKwRQ)
 - [TinyOS Prod (with updated msp430 platfrom support.)](http://wiesel.ece.utah.edu/redmine/projects/tinyos-prod)
+
+Documentation for TinyOS ports:
+- [EXP430 Experimenter Board](MSP-EXP430F5529-Platform-Support)
