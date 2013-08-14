@@ -14,4 +14,4 @@ Tutorials and documentation about porting TinyOS to a new platform:
 - [TinyOS Prod (with updated msp430 platfrom support.)](http://wiesel.ece.utah.edu/redmine/projects/tinyos-prod)
 
 Documentation for TinyOS ports:
-- [EXP430 Experimenter Board](MSP-EXP430F5529-Platform-Support)
+- [EXP430 Experimenter Board](wiki/MSP-EXP430F5529-Platform-Support)
