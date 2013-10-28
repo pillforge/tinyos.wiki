@@ -115,3 +115,10 @@ timers available and their current/conventional use in TinyOS.
 ### PWM
 
 There is jitter of 100us when a ~120Hz PWM signal is generated from SMCLK.
+
+### USCI
+Current USCI module assignments:
+- Radio SPI = UCB0
+- UART = UCA1
+- Other SPI = UCA0
+- I2C = UCB1  # Not tested yet
