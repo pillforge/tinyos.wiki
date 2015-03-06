@@ -85,6 +85,7 @@ To flash/debug programs with this approach, run the following:
 
      $ make exp430 install tilib
 or
+
      $ mspdebug tilib
 
 ### bsl5
