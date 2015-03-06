@@ -43,6 +43,8 @@ SUBSYSTEMS=="usb", ATTRS{idVendor}=="2047", ATTRS{idProduct}=="0200", MODE="0666
 #msp fet430uif
 SUBSYSTEMS=="usb", ATTRS{idVendor}=="0451", ATTRS{idProduct}=="f430", MODE="0666", GROUP="users"
 ```
+#Any Texas Instrument programmer
+SUBSYSTEM=="tty", ATTRS{manufacturer}=="Texas*",  MODE:="0666", GROUP="users"
 
 ### mspdebug
 
@@ -71,6 +73,13 @@ to "bring it back to life" is to start mspdebug and running prog on the exe file
     $ prog build/exp430/main.exe
 
 
+## mspdebug tilib
+The best way to use the MSP-FET430 jtag programmer is using the tilib library. To install this library, find libmsp430.so and place it in /usr/lib32/ or /usr/lib depending on whether it is 32 bit or 64 bit. Also make sure that mspdebug has the same architecture (32/64 bit) as libmsp430. To install a 32 bit mspdebug in ubuntu, use:
+
+     $ sudo apt-get install mspdebug:i386
+
+The main problem with this approach is having to find libmsp430.so in the first place. There are multiple ways to do this including compiling it from [source](http://www.ti.com/tool/MSPDS) or digging through Code Composer's installation files. 
+
 ### bsl5
 
 The other option is bsl, which uses a bootloader that ships with the microcontroller. For the x5xxx family of MSP430 
@@ -91,6 +100,8 @@ be plugged to the port labeled "5529 USB".
 
 There is a sequence of actions that puts the MSP430 in bsl mode. These are detailed in the datasheets, but for the 
 EXP430 board, the BSL button has to be pressed during reset or power up.
+
+
 
 ## ADC
 
