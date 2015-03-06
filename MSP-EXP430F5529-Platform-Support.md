@@ -81,6 +81,12 @@ The best way to use the MSP-FET430 jtag programmer is using the tilib library. T
 
 The main problem with this approach is having to find libmsp430.so in the first place. There are multiple ways to do this including compiling it from [source](http://www.ti.com/tool/MSPDS) or digging through Code Composer's installation files. 
 
+To flash/debug programs with this approach, run the following:
+
+     $ make exp430 install tilib
+or
+     $ mspdebug tilib
+
 ### bsl5
 
 The other option is bsl, which uses a bootloader that ships with the microcontroller. For the x5xxx family of MSP430 
