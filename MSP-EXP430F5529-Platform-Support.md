@@ -60,8 +60,15 @@ To install an app onto the EXP430, run:
 
     $ make exp430 install mspdebug
 
-Since mspdebug is used by default, the mspdebug part can be omitted.
+Since mspdebug is used by default, the mspdebug part can be omitted. However, if there are multiple device connected and you want to program a specific one, the command above can be extended with the serial number (actually the first few unique numbers of the serial number) of the device to be programmed. A list of the serial numbers can be obtained by running:
 
+    $ mspdebug rf2500 --usb-list
+
+Once the serial number is found (eg. 0612346), the command for programming it becomes:
+
+    $ make exp430 install mspdebug, 06
+
+### Faster programming ###
 According to [this](http://gitorious.org/openchronos/pages/Flashing) running the following makes the flashing process a
 bit faster.
 
